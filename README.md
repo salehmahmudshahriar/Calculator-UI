@@ -1,0 +1,4 @@
+A basic calculator ui design. I made it with simple html, css and the most important javascript. Here I used html for all the classes for my buttons of the calculator. Then I used css to design them up with fonts and mainly align them in the center to make it look like a calculator. Then in javascript I used this to make all the working mechamisms.
+A working calculator, designed with both html and css then working machanisms oide in javascript. Now in javascript I used seperate constructors for the keys of the calculator.
+Then I used necessary methods and variables to make it run. The most key features are the previous and current operand text elements, and the compute element with the cons.
+used stringNumber to take the number and use it in the compute to calculate given maths. and also the use of displayNumber and update display number are necessary.
